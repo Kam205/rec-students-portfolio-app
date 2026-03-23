@@ -1,0 +1,14 @@
+/**
+ * Public portfolio styles — intentionally minimal.
+ * Students: add typography, layout, colors, and motion here.
+ */
+
+.portfolio-page {
+  box-sizing: border-box;
+}
+
+.portfolio-page *,
+.portfolio-page *::before,
+.portfolio-page *::after {
+  box-sizing: inherit;
+}
